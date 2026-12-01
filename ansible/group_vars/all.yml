@@ -1,0 +1,6 @@
+---
+app_image: ghcr.io/mkor26/devops-ci-app
+app_tag: bedb305b9dc8464049535d14d6ea4536dcd34914
+app_container_name: devops-ci-app
+app_host_port: 5000
+app_internal_port: 5000
